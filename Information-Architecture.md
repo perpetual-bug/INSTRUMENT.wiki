@@ -1,12 +1,24 @@
-# Set
+- Audio Input
+- MIDI Input
+- OSC Input
 
-A Set is the equivalent of a whole performance: a sequence of Songs, playable in any order. A set has a series of Controllers, and a predefined Audio Configuration.
+- Audio Output
+- MIDI Output
+- OSC Output
 
+- Node
+- Audio Generator
+- FX Unit
 
-- **duration** _(int)_
+- Set
+- Song
+- Song Part
+- Preset
 
-- **controllers** _(Controller array)_
+- Mixer Setup
+- Mixer Channel
 
-- **songs** _(Song array)_
+- Sequence
+- Region
 
-- **channels** _(MixerChannel array)_
+- UI Mode
