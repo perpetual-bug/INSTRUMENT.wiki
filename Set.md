@@ -1,5 +1,3 @@
-# Set
-
 A Set is the equivalent of a whole performance: a sequence of Songs, playable in any order. A set has a series of Controllers, and a predefined Audio Configuration.
 
 
